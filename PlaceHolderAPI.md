@@ -5,6 +5,7 @@
 - KD Ratio: %playerstats_sky_kdr%
 - KillStreak: %playerstats_sky_killstreak%
 - Top KillStreak: %playerstats_sky_topkillstreak%
+- CombatLog-Timer %sky_combatlog_timer%
 
 ### LeaderBoard PlaceHolder
 
