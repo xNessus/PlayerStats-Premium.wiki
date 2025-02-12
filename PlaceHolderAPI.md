@@ -7,8 +7,6 @@
 - Top KillStreak: %playerstats_sky_topkillstreak%
 - CombatLog-Timer %sky_combatlog_timer%
 
-### LeaderBoard PlaceHolder
-
 # Top 10 Kills
 
   - '1 - %playerstats_nameskykills_1%: %playerstats_topskykills_1%'
