@@ -1,10 +1,10 @@
 ### PlaceHolderAPI
 
-Kills: %playerstats_sky_kills%
-Deaths: %playerstats_sky_deaths%
-KD Ratio: %playerstats_sky_kdr%
-KillStreak: %playerstats_sky_killstreak%
-Top KillStreak: %playerstats_sky_topkillstreak%
+- Kills: %playerstats_sky_kills%
+- Deaths: %playerstats_sky_deaths%
+- KD Ratio: %playerstats_sky_kdr%
+- KillStreak: %playerstats_sky_killstreak%
+- Top KillStreak: %playerstats_sky_topkillstreak%
 
 ### LeaderBoard PlaceHolder
 
